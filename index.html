@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO — Find Clothes That Match Your Style</title>
+    <link rel="stylesheet" href="./assets/CSS/theme.css">
+    <link rel="stylesheet" href="./assets/CSS/style.css">
+</head>
+
+<body>
+<div class="shop-page">
+
+    <!-- ================= PROMO ================= -->
+    <div class="promo-bar">
+        <span>Sign up and get 20% off to your first order.</span>
+        <a href="#">Sign Up Now</a>
+        <button class="promo-close" aria-label="Close promotion"></button>
+    </div>
+
+    <!-- ================= HEADER ================= -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-row">
+
+                <a class="logo" href="#" aria-label="SHOP.CO home">SHOP.CO</a>
+
+                <nav class="primary-nav" aria-label="Main navigation">
+                    <a class="shop-dropdown" href="#">
+                        <span>Shop</span>
+                        <svg viewBox="0 0 10 6" aria-hidden="true">
+                            <path d="m1 1 4 4 4-4"></path>
+                        </svg>
+                    </a>
+                    <a href="#">On Sale</a>
+                    <a href="#">New Arrivals</a>
+                    <a href="#">Brands</a>
+                </nav>
+
+                <form class="search-box" role="search">
+                    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="6.5"></circle>
+                        <path d="m16 16 5 5"></path>
+                    </svg>
+                    <input type="search" placeholder="Search for products..." aria-label="Search for products">
+                </form>
+
+                <div class="header-icons">
+                    <button class="header-icon" aria-label="Shopping cart">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M4 5h2l2.1 10.1a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 1.9-1.4L21 9H7"></path>
+                            <circle cx="10" cy="20" r="1"></circle>
+                            <circle cx="18" cy="20" r="1"></circle>
+                        </svg>
+                    </button>
+
+                    <button class="header-icon" aria-label="Account">
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="12" cy="8" r="3"></circle>
+                            <path d="M6.5 20c.8-3.2 2.6-5 5.5-5s4.7 1.8 5.5 5"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <main>
+        <section class="hero">
+            <div class="hero-panel">
+
+                <div class="hero-copy">
+                    <h1 class="hero-title">
+                        Find clothes<br>
+                        that matches<br>
+                        your style
+                    </h1>
+
+                    <p class="hero-description">
+                        Browse through our diverse range of meticulously crafted garments,
+                        designed to bring out your individuality and cater to your sense of style.
+                    </p>
+
+                    <a class="hero-button" href="#">Shop Now</a>
+
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">International Brands</span>
+                        </div>
+
+                        <div class="stat">
+                            <span class="stat-number">2,000+</span>
+                            <span class="stat-label">High-Quality Products</span>
+                        </div>
+
+                        <div class="stat">
+                            <span class="stat-number">30,000+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!--
+                    These are the two hero image slots.
+                    Swap their src values with the original Figma-exported
+                    transparent PNG/JPG assets for exact asset matching.
+                -->
+                <div class="hero-people" aria-hidden="true">
+
+                    <img
+                        class="hero-person hero-man"
+                        src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=900&q=90"
+                        alt=""
+                    >
+
+                    <img
+                        class="hero-person hero-woman"
+                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=90"
+                        alt=""
+                    >
+                </div>
+
+                <span class="hero-spark" aria-hidden="true"></span>
+            </div>
+        </section>
+
+        <!-- ================= BRANDS ================= -->
+        <section class="brand-strip" aria-label="Featured brands">
+            <div class="container">
+                <div class="brand-list">
+                    <a class="brand-item versace" href="#">VERSACE</a>
+                    <a class="brand-item zara" href="#">ZARA</a>
+                    <a class="brand-item gucci" href="#">GUCCI</a>
+                    <a class="brand-item prada" href="#">PRADA</a>
+                    <a class="brand-item ck" href="#">Calvin Klein</a>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+</body>
+</html>

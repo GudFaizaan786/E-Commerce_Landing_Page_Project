@@ -1,0 +1,82 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+:root{
+    --font-family-base:"Be Vietnam Pro",Arial,sans-serif;
+    --font-family-heading:"Be Vietnam Pro",Arial,sans-serif;
+    --line-height-base:1.5;
+
+    --primary:#FF9500;
+    --dark:#1A1A1A;
+    --dark-800:#262626;
+    --dark-600:#4C4C4D;
+    --dark-300:#F1F1F3;
+    --white:#fff;
+
+    --body-bg:#fff;
+    --body-color:#4C4C4D;
+    --border-color:#e8e8e8;
+
+    --border-radius:10px;
+    --border-radius-md:8px;
+    --border-radius-sm:6px;
+    --transition-base:.25s ease;
+
+    --container-sm:540px;
+    --container-md:720px;
+    --container-lg:940px;
+    --container-xl:1140px;
+    --container-xxl:1314px;
+    --container-padding:12px;
+}
+
+body{
+    scroll-behavior:smooth;
+    font-family:var(--font-family-base);
+    line-height:var(--line-height-base);
+    font-size:14px;
+    color:var(--body-color);
+    background:var(--body-bg);
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+button,input{
+    font:inherit;
+}
+
+img{
+    display:block;
+    max-width:100%;
+}
+
+.container{
+    width:100%;
+    max-width:100%;
+    margin-inline:auto;
+    padding-inline:var(--container-padding);
+}
+
+@media(min-width:576px){
+    .container{max-width:var(--container-sm);}
+}
+@media(min-width:768px){
+    .container{max-width:var(--container-md);}
+}
+@media(min-width:992px){
+    :root{--container-padding:17px;}
+    .container{max-width:var(--container-lg);}
+    body{font-size:16px;}
+}
+@media(min-width:1200px){
+    .container{max-width:var(--container-xl);}
+}
+@media(min-width:1400px){
+    .container{max-width:var(--container-xxl);}
+}

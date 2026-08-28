@@ -1,0 +1,520 @@
+ @import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap");
+
+/* =========================================================
+   SHOP.CO — FIRST SCREEN / FIGMA REPLICA
+   Desktop reference: 756 × 483
+   ========================================================= */
+
+html,
+body{
+    min-height:100%;
+}
+
+.shop-page{
+    width:100%;
+    overflow:hidden;
+    background:#fff;
+}
+
+/* ================= PROMO BAR ================= */
+
+.promo-bar{
+    height:20px;
+    background:#000;
+    color:#fff;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:7px;
+    line-height:1;
+}
+
+.promo-bar a{
+    text-decoration:underline;
+    margin-left:3px;
+}
+
+.promo-close{
+    position:absolute;
+    right:52px;
+    top:50%;
+    translate:0 -50%;
+    width:12px;
+    height:12px;
+    border:0;
+    background:transparent;
+    cursor:pointer;
+}
+
+.promo-close::before,
+.promo-close::after{
+    content:"";
+    position:absolute;
+    width:10px;
+    height:1px;
+    background:#fff;
+    left:1px;
+    top:5px;
+}
+
+.promo-close::before{rotate:45deg;}
+.promo-close::after{rotate:-45deg;}
+
+/* ================= MAIN HEADER ================= */
+
+.main-header{
+    height:71px;
+    background:#fff;
+    border-bottom:1px solid #f0f0f0;
+}
+
+.main-header .container{
+    height:100%;
+}
+
+.header-row{
+    height:100%;
+    display:flex;
+    align-items:center;
+}
+
+.logo{
+    flex:0 0 auto;
+    color:#050505;
+    font-size:20px;
+    line-height:1;
+    font-weight:900;
+    letter-spacing:-1.2px;
+}
+
+.primary-nav{
+    display:flex;
+    align-items:center;
+    gap:22px;
+    margin-left:23px;
+    flex:0 0 auto;
+}
+
+.primary-nav a{
+    color:#1d1d1d;
+    font-size:9px;
+    font-weight:400;
+    white-space:nowrap;
+}
+
+.shop-dropdown{
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+
+.shop-dropdown svg{
+    width:7px;
+    height:7px;
+    fill:none;
+    stroke:#111;
+    stroke-width:1.5;
+}
+
+.search-box{
+    height:26px;
+    flex:1;
+    max-width:300px;
+    margin-left:22px;
+    border-radius:15px;
+    background:#f2f2f2;
+    display:flex;
+    align-items:center;
+    padding:0 11px;
+}
+
+.search-icon{
+    width:13px;
+    height:13px;
+    flex:0 0 13px;
+    fill:none;
+    stroke:#8a8a8a;
+    stroke-width:1.7;
+}
+
+.search-box input{
+    width:100%;
+    min-width:0;
+    border:0;
+    outline:0;
+    background:transparent;
+    padding:0 0 0 8px;
+    color:#333;
+    font-size:8px;
+}
+
+.search-box input::placeholder{
+    color:#a4a4a4;
+}
+
+.header-icons{
+    display:flex;
+    align-items:center;
+    gap:13px;
+    margin-left:20px;
+}
+
+.header-icon{
+    width:16px;
+    height:16px;
+    display:grid;
+    place-items:center;
+    border:0;
+    background:transparent;
+    color:#080808;
+    cursor:pointer;
+    padding:0;
+}
+
+.header-icon svg{
+    width:15px;
+    height:15px;
+    fill:none;
+    stroke:currentColor;
+    stroke-width:1.7;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    padding:0 6px;
+    background:#fff;
+}
+
+.hero-panel{
+    height:323px;
+    position:relative;
+    overflow:hidden;
+    background:#f5f3f4;
+}
+
+.hero-copy{
+    position:absolute;
+    z-index:3;
+    left:47px;
+    top:28px;
+    width:360px;
+}
+
+.hero-title{
+    color:#050505;
+    font-size:34px;
+    line-height:.97;
+    letter-spacing:-1.8px;
+    font-weight:900;
+    text-transform:uppercase;
+    max-width:350px;
+}
+
+.hero-description{
+    margin-top:10px;
+    max-width:310px;
+    color:#737373;
+    font-size:7.5px;
+    line-height:1.45;
+}
+
+.hero-button{
+    margin-top:12px;
+    width:110px;
+    height:27px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:16px;
+    border:0;
+    background:#000;
+    color:#fff;
+    font-size:8px;
+    cursor:pointer;
+}
+
+.hero-stats{
+    margin-top:28px;
+    display:flex;
+    align-items:flex-start;
+}
+
+.stat{
+    min-width:91px;
+    padding-right:17px;
+    margin-right:16px;
+    border-right:1px solid #dedede;
+}
+
+.stat:last-child{
+    border-right:0;
+    margin-right:0;
+}
+
+.stat-number{
+    display:block;
+    color:#111;
+    font-size:22px;
+    line-height:1;
+    font-weight:500;
+    letter-spacing:-.5px;
+}
+
+.stat-label{
+    display:block;
+    margin-top:3px;
+    color:#777;
+    font-size:7px;
+    line-height:1.2;
+}
+
+/* Hero people.
+   Replace these two URLs with the original Figma PNG cut-outs
+   for a pixel-identical asset match. */
+.hero-people{
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:53%;
+    height:100%;
+    z-index:2;
+}
+
+.hero-person{
+    position:absolute;
+    bottom:-1px;
+    object-fit:cover;
+    object-position:top center;
+}
+
+.hero-man{
+    width:58%;
+    height:94%;
+    right:1%;
+    border-radius:44% 44% 0 0;
+}
+
+.hero-woman{
+    width:47%;
+    height:72%;
+    right:29%;
+    bottom:-1px;
+    z-index:2;
+    border-radius:48% 48% 0 0;
+}
+
+.hero-spark{
+    position:absolute;
+    z-index:4;
+    right:42px;
+    top:25px;
+    width:50px;
+    height:50px;
+    background:#000;
+    clip-path:polygon(
+        50% 0,
+        60% 39%,
+        100% 50%,
+        60% 61%,
+        50% 100%,
+        40% 61%,
+        0 50%,
+        40% 39%
+    );
+}
+
+/* ================= BRAND STRIP ================= */
+
+.brand-strip{
+    height:64px;
+    background:#000;
+    color:#fff;
+}
+
+.brand-strip .container{
+    height:100%;
+}
+
+.brand-list{
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding-inline:2px;
+}
+
+.brand-item{
+    color:#fff;
+    white-space:nowrap;
+    line-height:1;
+}
+
+.brand-item.versace{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:21px;
+    letter-spacing:-.6px;
+}
+
+.brand-item.zara{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:24px;
+    font-weight:700;
+    letter-spacing:-3px;
+}
+
+.brand-item.gucci{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:23px;
+    letter-spacing:-1px;
+}
+
+.brand-item.prada{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:24px;
+    font-weight:700;
+    letter-spacing:-1px;
+}
+
+.brand-item.ck{
+    font-family:Arial,sans-serif;
+    font-size:20px;
+    font-weight:300;
+    letter-spacing:-1.5px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:767px){
+
+    .promo-bar{
+        height:20px;
+        font-size:6px;
+    }
+
+    .promo-close{
+        right:10px;
+    }
+
+    .main-header{
+        height:58px;
+    }
+
+    .logo{
+        font-size:17px;
+    }
+
+    .primary-nav{
+        display:none;
+    }
+
+    .search-box{
+        max-width:none;
+        margin-left:14px;
+        height:28px;
+    }
+
+    .header-icons{
+        gap:7px;
+        margin-left:9px;
+    }
+
+    .header-icon{
+        width:15px;
+        height:15px;
+    }
+
+    .hero{
+        padding:0;
+    }
+
+    .hero-panel{
+        height:365px;
+    }
+
+    .hero-copy{
+        left:20px;
+        top:28px;
+        width:55%;
+    }
+
+    .hero-title{
+        font-size:31px;
+        letter-spacing:-1.5px;
+    }
+
+    .hero-description{
+        max-width:230px;
+        font-size:7px;
+    }
+
+    .hero-stats{
+        margin-top:20px;
+    }
+
+    .stat{
+        min-width:auto;
+        padding-right:9px;
+        margin-right:9px;
+    }
+
+    .stat-number{
+        font-size:16px;
+    }
+
+    .stat-label{
+        font-size:5.5px;
+    }
+
+    .hero-people{
+        width:59%;
+        opacity:.98;
+    }
+
+    .hero-spark{
+        width:32px;
+        height:32px;
+        right:12px;
+        top:15px;
+    }
+
+    .brand-strip{
+        height:55px;
+    }
+
+    .brand-list{
+        overflow:hidden;
+        gap:18px;
+    }
+
+    .brand-item.versace{font-size:15px;}
+    .brand-item.zara{font-size:17px;}
+    .brand-item.gucci{font-size:16px;}
+    .brand-item.prada{font-size:17px;}
+    .brand-item.ck{font-size:14px;}
+}
+
+@media(min-width:992px){
+    .promo-close{right:50px;}
+}
+
+@media(min-width:1200px){
+    .hero-title{font-size:42px;}
+    .hero-copy{left:47px;top:29px;}
+    .hero-description{font-size:8px;}
+    .hero-button{margin-top:13px;}
+}
+
+@media(min-width:1400px){
+    .main-header{height:76px;}
+    .hero-panel{height:430px;}
+    .hero-copy{left:55px;top:38px;}
+    .hero-title{font-size:50px;max-width:500px;}
+    .hero-description{font-size:10px;max-width:400px;}
+    .hero-button{width:130px;height:32px;font-size:10px;}
+    .hero-stats{margin-top:35px;}
+    .stat-number{font-size:27px;}
+    .stat-label{font-size:8px;}
+    .brand-strip{height:75px;}
+}
